@@ -40,6 +40,7 @@ let revealed = false;
 let status = null;                 // {kind:'ok'|'err'|'hint', html}
 let cmdHist = [], hPos = 0;
 let dataView = null;               // which table / collection the data panel shows
+let stepsOpen = false;              // whether the "think it through" panel is open
 let db = null;                     // live SQL database for the current question
 let mongoState = null;             // live MongoDB state for the current question
 let stepState = {};                // answered steps per question
@@ -287,6 +288,7 @@ function renderOutline(){
 function renderQ(){
   const q = Q(), g = goldenOf(q);
   const box = $('q');
+  const keepScroll = box.scrollTop;
   let st;
   if (done.has(idx) && (!status || status.kind === 'ok')) st = `<div class="status ok"><strong>✓ Correct.</strong> ${h(g ? '' : '')}</div>`;
   else if (status) st = `<div class="status ${status.kind}">${status.html}</div>`;
@@ -311,6 +313,12 @@ function renderQ(){
   $('rst').onclick = () => { goTo(idx, true); };
   box.querySelectorAll('[data-opt]').forEach(b => b.onclick = () => pickStep(q, b));
   box.querySelectorAll('.copy').forEach(b => b.onclick = () => copyText(b.dataset.txt, b));
+  const det = box.querySelector('details.steps');
+  if (det){
+    det.open = stepsOpen;
+    det.addEventListener('toggle', () => { stepsOpen = det.open; });
+  }
+  box.scrollTop = keepScroll;
 }
 function dataPreview(q){
   if (isSql(q)){
@@ -356,7 +364,10 @@ function pickStep(q, b){
   const key = q.id + ':' + i;
   if (stepState[key] !== undefined) return;
   stepState[key] = j;
+  stepsOpen = true;
   renderQ();
+  const step = $('q').querySelector('[data-opt="' + i + ':' + j + '"]');
+  if (step && step.scrollIntoView) step.scrollIntoView({ block:'nearest' });
 }
 function revealHtml(q, g){
   const steps = (q.steps || []).map(s => `<li><b>${h(s.t)}</b> — ${h(s.a)}${s.c ? ` <code>${h(s.c)}</code>` : ''}</li>`).join('');
@@ -425,6 +436,7 @@ function goTo(i, rebuild){
   idx = Math.min(Math.max(0, i), flat.length-1);
   revealed = false; status = null;
   seedQuestion(Q());
+  stepsOpen = false;
   out.innerHTML = '';
   banner();
   line(`── Question ${idx+1} · ${Q().id} ──`, 'sep');
@@ -488,9 +500,26 @@ $('next').onclick = () => {
   if (idx === flat.length-1){ done.add(idx); save(); renderAll(); return; }
   goTo(idx+1);
 };
-$('menu').onclick = () => { $('outline').classList.toggle('open'); $('scrim').classList.toggle('on'); };
-$('scrim').onclick = () => { $('outline').classList.remove('open'); $('scrim').classList.remove('on'); };
+/* On a wide screen the outline is a sidebar, so the menu button collapses it.
+   On a narrow screen it is an off-canvas overlay, so the button slides it in. */
+const NARROW = () => window.innerWidth <= 1240;
+function outlineOpen(on){
+  $('outline').classList.toggle('open', on);
+  $('scrim').classList.toggle('on', on);
+  $('menu').setAttribute('aria-expanded', on ? 'true' : 'false');
+}
+function setSide(on){
+  sideOff = !on;
+  document.body.classList.toggle('side-off', sideOff);
+  saveOutline();
+}
+$('menu').onclick = () => {
+  if (NARROW()) outlineOpen(!$('outline').classList.contains('open'));
+  else setSide(document.body.classList.contains('side-off'));
+};
+$('scrim').onclick = () => outlineOpen(false);
 $('fs').onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); };
+window.addEventListener('resize', () => { if (!NARROW()) outlineOpen(false); });
 $('dtog').onclick = () => { const d = $('data'); d.classList.toggle('min'); $('dtog').textContent = d.classList.contains('min') ? 'Show' : 'Hide'; };
 $('dsBtn').onclick = () => showDataset();
 $('outline').addEventListener('click', e => {
@@ -506,7 +535,10 @@ $('outline').addEventListener('click', e => {
     if (all.dataset.all === 'open') closed.clear(); else CHAPTERS.forEach(c => closed.add(c.id));
     saveOutline(); renderOutline(); return;
   }
-  if (t.id === 'olHide'){ sideOff = !sideOff; document.body.classList.toggle('side-off', sideOff); saveOutline(); return; }
+  if (t.id === 'olHide'){
+    if (NARROW()) outlineOpen(false); else setSide(false);
+    return;
+  }
   const qi = t.closest('[data-i]');
   if (qi){ goTo(+qi.dataset.i); return; }
 });
