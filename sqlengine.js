@@ -1747,7 +1747,7 @@ function renderTable(cols, rows){
   const numeric = cols.map((c, i) => cells.length > 0 && cells.every(row => row[i] === '' || /^-?\d+(\.\d+)?$/.test(row[i])));
   const pad = (s, w, right) => right ? s.padStart(w) : s.padEnd(w);
   const header = cols.map((c, i) => ' ' + pad(c.name, widths[i], numeric[i]) + ' ').join('|');
-  const sep = header.split('|').map(s => s.replace(/ /g, '-')).join('+');
+  const sep = cols.map((c, i) => '-'.repeat(widths[i] + 2)).join('+');
   const body = cells.map(row => row.map((s, i) => ' ' + pad(s, widths[i], numeric[i]) + ' ').join('|').replace(/\s+$/, ''));
   return [header, sep].concat(body).concat([`(${rows.length} rows)`]).join('\n');
 }

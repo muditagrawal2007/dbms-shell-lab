@@ -301,7 +301,6 @@ function renderQ(){
     ${q.topics && q.topics.length ? `<div class="chips">${q.topics.map(t => `<span class="chip">${h(t)}</span>`).join('')}</div>` : ''}
     ${q.intro ? `<div class="story">${q.intro}</div>` : ''}
     ${q.tasks ? `<div class="tasks">${q.tasks}</div>` : ''}
-    ${dataPreview(q)}
     ${stepsHtml(q)}
     ${st}
     <div class="btnrow">
@@ -319,24 +318,6 @@ function renderQ(){
     det.addEventListener('toggle', () => { stepsOpen = det.open; });
   }
   box.scrollTop = keepScroll;
-}
-function dataPreview(q){
-  if (isSql(q)){
-    const names = Object.keys(q.tables || {});
-    if (!names.length) return '';
-    return `<div class="preview"><div class="phead"><b>Sample tables</b><span>${names.map(n => h(n)).join(', ')}</span></div>
-      ${names.map(n => `<div class="pblock"><div class="ptitle">${h(n)}</div>${sqlPreview(q.tables[n])}</div>`).join('')}</div>`;
-  }
-  const names = Object.keys(q.collections || {});
-  if (!names.length) return '';
-  return `<div class="preview"><div class="phead"><b>Sample collections</b><span>${names.map(n => h(n)).join(', ')}</span></div>
-    ${names.map(n => `<div class="pblock"><div class="ptitle">${h(n)}</div><pre class="pdoc">${h(JSON.stringify(q.collections[n].slice(0,2), null, 1))}</pre></div>`).join('')}</div>`;
-}
-function sqlPreview(t){
-  const head = `<tr>${t.cols.map(c => `<th>${h(c)}</th>`).join('')}</tr>`;
-  const rows = t.rows.slice(0,4).map(r => `<tr>${t.cols.map((c,i) => `<td>${h(cellText(r[i]))}</td>`).join('')}</tr>`).join('');
-  const more = t.rows.length > 4 ? `<div class="pmore">…and ${t.rows.length-4} more rows — the Data panel on the right has them all</div>` : '';
-  return `<table class="prev">${head}${rows}</table>${more}`;
 }
 function stepsHtml(q){
   if (!q.steps || !q.steps.length) return '';
