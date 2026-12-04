@@ -206,12 +206,12 @@ function judge(){
   if (isSql(q)){
     if (!g.mutates) return null;
     const now = sqlStateSig(db), want = g.state;
-    if (now === want) return { ok:true, html:'<strong>✓ Correct.</strong> The tables now hold exactly the data the answer produces.' };
+    if (now === want) return { ok:true, kind:'ok', html:'<strong>✓ Correct.</strong> The tables now hold exactly the data the answer produces.' };
     return { ok:false, kind:'hint', html:'The tables are not in the state the answer produces yet. ' + stateDiff(now, want) };
   }
   if (!g.mutates) return null;
   const now = mongoStateSig(window.currentState()), want = g.state;
-  if (now === want) return { ok:true, html:'<strong>✓ Correct.</strong> The collections now hold exactly the data the answer produces.' };
+  if (now === want) return { ok:true, kind:'ok', html:'<strong>✓ Correct.</strong> The collections now hold exactly the data the answer produces.' };
   return { ok:false, kind:'hint', html:'The collections are not in the state the answer produces yet.' };
 }
 function stateDiff(now, want){
@@ -239,7 +239,7 @@ function judgeOutput(sqlLast, mongoOut){
           return { ok:false, kind:'hint', html:`Row ${r+1}, column <code>${h(g.cols[c])}</code>: you got <code>${h(cellText(sqlLast.rows[r][c]))}</code>, the answer gives <code>${h(cellText(g.rows[r][c]))}</code>.` };
     const st = judge();
     if (st && !st.ok) return st;
-    return { ok:true, html:'<strong>✓ Correct.</strong> Your query returns exactly the rows the answer does.' };
+    return { ok:true, kind:'ok', html:'<strong>✓ Correct.</strong> Your query returns exactly the rows the answer does.' };
   }
   const got = String(mongoOut || '').trim();
   const want = String(g.out || '').trim();
@@ -248,7 +248,7 @@ function judgeOutput(sqlLast, mongoOut){
   }
   const st = judge();
   if (st && !st.ok) return st;
-  return { ok:true, html:'<strong>✓ Correct.</strong> Your command returns exactly the documents the answer does.' };
+  return { ok:true, kind:'ok', html:'<strong>✓ Correct.</strong> Your command returns exactly the documents the answer does.' };
 }
 
 /* ---------------- outline ---------------- */
@@ -289,9 +289,12 @@ function renderQ(){
   const q = Q(), g = goldenOf(q);
   const box = $('q');
   const keepScroll = box.scrollTop;
+  const okText = isSql(q) ? 'Your query returns exactly the rows the answer does.'
+                           : 'Your command returns exactly the documents the answer does.';
   let st;
-  if (done.has(idx) && (!status || status.kind === 'ok')) st = `<div class="status ok"><strong>✓ Correct.</strong> ${h(g ? '' : '')}</div>`;
-  else if (status) st = `<div class="status ${status.kind}">${status.html}</div>`;
+  if (status && status.kind === 'ok') st = `<div class="status ok">${status.html}</div>`;
+  else if (done.has(idx)) st = `<div class="status ok"><strong>✓ Correct.</strong> ${okText}</div>`;
+  else if (status) st = `<div class="status ${status.kind || (status.ok ? 'ok' : 'hint')}">${status.html}</div>`;
   else st = `<div class="status wait">Type your answer in the shell and press Enter.</div>`;
 
   box.innerHTML = `
