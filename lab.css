@@ -87,7 +87,8 @@ button.chap-head:hover{background:var(--hover)}
 .tasks ol{margin:0;padding-left:22px}
 .tasks li{margin-bottom:6px;font-size:15px;color:var(--ink2)}
 .tasks code,.preview code,.status code,.reveal code,.trap code,.stepsout code{background:var(--line2);padding:1px 6px;border-radius:4px;font-size:.9em;color:var(--ink)}
-.status{border-radius:8px;padding:12px 14px;font-size:15px;border:1px solid var(--line);background:var(--page);color:var(--ink2)}
+.status{border-radius:8px;padding:12px 14px;font-size:15px;border:1px solid var(--line);background:var(--page);color:var(--ink2);overflow-wrap:anywhere;word-break:break-word}
+.status code{white-space:normal}
 .status.hint{background:var(--warnbg);border-color:#F5C451;color:var(--ink)}
 .status.err{background:var(--errbg);border-color:#F3A79F;color:var(--ink)}
 .status.ok{background:#D8F9E9;border:1px solid #3FB37E;color:#04684C;box-shadow:inset 4px 0 0 var(--accent);font-size:15.5px}
@@ -153,6 +154,14 @@ table.prev th{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:
 .stepsout>b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:6px}
 .stepsout ol{margin:0;padding-left:20px}
 .stepsout li{margin-bottom:4px}
+.expect{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}
+.expect>summary{cursor:pointer;padding:10px 14px;font-weight:bold;font-size:13.5px;color:var(--muted);list-style:none;background:var(--page);border-bottom:1px solid var(--line2)}
+.expect>summary::-webkit-details-marker{display:none}
+.expect>summary:before{content:"▸ ";color:var(--accent)}
+.expect[open]>summary:before{content:"▾ "}
+.expect>summary:hover{color:var(--ink)}
+.expect .codebox{padding:10px 12px 12px}
+.expect pre{margin:0;background:var(--sh-bg);color:var(--sh-str);padding:12px 14px;border-radius:6px;font-size:13px;line-height:1.45;white-space:pre-wrap;overflow:auto;max-height:260px}
 .expected span{display:block;font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:6px}
 .expected pre{background:var(--page);color:var(--ink);padding:12px 14px;font-size:13px;padding-right:86px !important}
 

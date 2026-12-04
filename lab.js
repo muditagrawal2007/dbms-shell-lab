@@ -244,7 +244,7 @@ function judgeOutput(sqlLast, mongoOut){
   const got = String(mongoOut || '').trim();
   const want = String(g.out || '').trim();
   if (got !== want){
-    return { ok:false, kind:'hint', html:'That is not the output the answer produces. Compare your result with the expected output shown below the answer.' };
+    return { ok:false, kind:'hint', html:'That is not the output the answer produces. Compare your result with the expected output below.' };
   }
   const st = judge();
   if (st && !st.ok) return st;
@@ -297,6 +297,14 @@ function renderQ(){
   else if (status) st = `<div class="status ${status.kind || (status.ok ? 'ok' : 'hint')}">${status.html}</div>`;
   else st = `<div class="status wait">Type your answer in the shell and press Enter.</div>`;
 
+  /* when the answer is not right yet, put the expected output right under the
+     verdict so it can be compared straight away */
+  const showExpected = g && g.out && !done.has(idx) && status && status.kind !== 'ok';
+  const expectHtml = showExpected ? `<details class="expect" open>
+      <summary>Expected output — check your result against this</summary>
+      <div class="codebox"><pre>${h(g.out)}</pre></div>
+    </details>` : '';
+
   box.innerHTML = `
     <div class="qhead"><span class="tag">${isSql(q) ? 'PostgreSQL' : 'MongoDB'}</span>
       <span class="qn">Day ${q.day} · Question ${idx+1} of ${flat.length} · ${q.diff} · ${q.minutes} min${q.marks ? ' · ' + q.marks + ' marks' : ''}</span></div>
@@ -306,6 +314,7 @@ function renderQ(){
     ${q.tasks ? `<div class="tasks">${q.tasks}</div>` : ''}
     ${stepsHtml(q)}
     ${st}
+    ${expectHtml}
     <div class="btnrow">
       <button class="btn${done.has(idx)?'':' primary'}" id="rev" type="button">${revealed ? 'Hide answer' : 'Show answer'}</button>
       <button class="btn" id="rst" type="button" title="Load the sample data again and clear the shell">↺ Reset to this question</button>
