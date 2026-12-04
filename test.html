@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBMS Shell Lab · 112 SQL &amp; MongoDB placement questions</title>
+<meta name="description" content="Practise 112 DBMS placement questions in a real SQL shell and a real mongosh, right in the browser.">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <button class="menu" id="menu" type="button" aria-controls="outline" aria-expanded="false">☰ Outline</button>
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <ellipse cx="12" cy="5.5" rx="8" ry="3" fill="none" stroke="#00ED64" stroke-width="1.8"/>
+        <path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13" fill="none" stroke="#00ED64" stroke-width="1.8"/>
+        <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="#00ED64" stroke-width="1.8"/>
+      </svg>
+      <span><b>DBMS Shell Lab</b><small>112 SQL &amp; MongoDB placement questions</small></span>
+    </a>
+    <div class="prog" aria-live="polite"><span id="progText"></span><div class="bar"><i id="progBar"></i></div></div>
+    <button class="fsbtn" id="fs" type="button">⛶ Full screen</button>
+  </header>
+
+  <div class="frame">
+    <nav class="outline" id="outline" aria-label="Course outline"></nav>
+    <div class="work">
+      <main class="panes">
+        <section class="q" id="q" aria-live="polite"></section>
+        <section class="right">
+          <div class="shell" id="shell">
+            <div class="shbar"><span class="live"></span><span class="t" id="shTitle">PSQL</span><span class="conn" id="conn"></span><button id="clr" type="button">Clear</button></div>
+            <div class="out" id="out"></div>
+            <div class="inrow"><span class="pr" id="prompt"></span><textarea id="cmd" rows="1" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="shell input"></textarea></div>
+          </div>
+          <div class="data" id="data">
+            <div class="dhead"><b>Data</b><span class="crumbs" id="dcrumb"></span><span class="chips" id="dchips"></span><span class="sp"></span><button class="mini" id="dsBtn" type="button">{ } Dataset code</button><button class="mini" id="dtog" type="button">Hide</button></div>
+            <div class="dbody" id="dbody"></div>
+          </div>
+        </section>
+      </main>
+      <footer class="bot">
+        <button class="nav" id="prev" type="button">← Previous</button>
+        <span class="crumb" id="crumb"></span>
+        <span class="credit"><b>Innovation in Education</b><i>·</i>Satyaki Das</span>
+        <span class="hint">Enter runs · Shift+Enter new line · ↑↓ history</span>
+        <button class="nav" id="next" type="button">Next →</button>
+      </footer>
+    </div>
+  </div>
+  <div class="scrim" id="scrim"></div>
+</div>
+
+<script src="engine.js"></script>
+<script src="sqlengine.js"></script>
+<script src="bank.js"></script>
+<script src="golden.js"></script>
+<script src="lab.js"></script>
+<script>
+const lines = [];
+const L = window.__lab;
+let pass = 0, fail = 0;
+for (let i = 0; i < L.flat.length; i++){
+  L.goTo(i);
+  const q = L.current();
+  let j = null, r = null;
+  try {
+    if (q.kind === 'SQL'){ r = L.runSql(q.solution); j = L.judgeOutput(r.last, null); }
+    else { r = L.runMongo(q.solution); j = L.judgeOutput(null, r.out); }
+  } catch (e){ lines.push(`${q.id} THREW ${e.message}`); fail++; continue; }
+  if (j && j.ok) pass++;
+  else { fail++; lines.push(`${q.id} NOT MARKED CORRECT: ${j ? j.html : 'no verdict'}`); }
+}
+L.goTo(0);
+const wrong = L.runSql('SELECT username FROM users ORDER BY username;');
+const jw = L.judgeOutput(wrong.last, null);
+if (jw && !jw.ok) pass++; else { fail++; lines.push('a wrong query was accepted'); }
+L.goTo(0);
+const err = L.runSql('SELECT nope FROM users;');
+if (err && err.err) pass++; else { fail++; lines.push('a broken query did not raise an error'); }
+if (L.flat.length === 112) pass++; else { fail++; lines.push('expected 112 questions, got ' + L.flat.length); }
+document.getElementById('out').textContent = 'RESULT PASS ' + pass + ' FAIL ' + fail + '\n' + lines.join('\n');
+</script>
+</body></html>

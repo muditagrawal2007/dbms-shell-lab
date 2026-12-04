@@ -1,0 +1,1340 @@
+{
+ "source": "Newton School assignment b2dw0kdg00ss / pcn5f33mvrq3",
+ "order": [
+  {
+   "title": "[Day 1] Cancellation rate by city",
+   "id": "Q-SQL-01",
+   "kind": "SQL",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - GROUP BY Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 1] Logins per user",
+   "id": "Q-SQL-02",
+   "kind": "SQL",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "COUNT (SQL)",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 1] Active days per user",
+   "id": "I-SQL-01",
+   "kind": "SQL",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - DISTINCT Clause",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 1] Tips and clean-up in the rides table",
+   "id": "I-SQL-02",
+   "kind": "SQL",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - DML",
+    "SQL - ALTER Command"
+   ]
+  },
+  {
+   "title": "[Day 1] Clean the email list",
+   "id": "I-SQL-03",
+   "kind": "SQL",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL String Functions",
+    "SQL Null Function"
+   ]
+  },
+  {
+   "title": "[Day 1] Fest event picker",
+   "id": "Q-MDB-01",
+   "kind": "MongoDB",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 1] Netflix standouts",
+   "id": "I-MDB-01",
+   "kind": "MongoDB",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 1] Order status counts",
+   "id": "I-MDB-02",
+   "kind": "MongoDB",
+   "day": 1,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 2] Canteen regulars",
+   "id": "Q-SQL-03",
+   "kind": "SQL",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 2] Tenure buckets",
+   "id": "Q-SQL-04",
+   "kind": "SQL",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - GROUP BY Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 2] Discounted sales",
+   "id": "I-SQL-04",
+   "kind": "SQL",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 2] Grade distribution",
+   "id": "I-SQL-05",
+   "kind": "SQL",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL String Functions",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 2] Mid-level hires",
+   "id": "I-SQL-06",
+   "kind": "SQL",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "SQL - WHERE Clause",
+    "SQL Date & Time Functions"
+   ]
+  },
+  {
+   "title": "[Day 2] Mark an order delivered",
+   "id": "Q-MDB-02",
+   "kind": "MongoDB",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 2] Recent hits",
+   "id": "I-MDB-03",
+   "kind": "MongoDB",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Update Methods"
+   ]
+  },
+  {
+   "title": "[Day 2] Released Hindi movies",
+   "id": "I-MDB-04",
+   "kind": "MongoDB",
+   "day": 2,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 3] Average order value by city",
+   "id": "Q-SQL-05",
+   "kind": "SQL",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "AVG (SQL)",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 3] Customers with a perfect record",
+   "id": "Q-SQL-06",
+   "kind": "SQL",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 3] Beating the class average",
+   "id": "I-SQL-07",
+   "kind": "SQL",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Correlated Subqueries",
+    "AVG (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 3] Above their department average",
+   "id": "I-SQL-08",
+   "kind": "SQL",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Over and Partition By (SQL)",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 3] Category revenue",
+   "id": "I-SQL-09",
+   "kind": "SQL",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 3] On Netflix and Prime",
+   "id": "Q-MDB-03",
+   "kind": "MongoDB",
+   "day": 3,
+   "difficulty": "Easy",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 3] A light watch",
+   "id": "I-MDB-05",
+   "kind": "MongoDB",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 3] Best genres",
+   "id": "I-MDB-06",
+   "kind": "MongoDB",
+   "day": 3,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 4] Departments with no employees",
+   "id": "Q-SQL-07",
+   "kind": "SQL",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 4] Employee data quality report",
+   "id": "Q-SQL-08",
+   "kind": "SQL",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL String Functions",
+    "SQL - UNION Operator"
+   ]
+  },
+  {
+   "title": "[Day 4] Course averages and absentees",
+   "id": "I-SQL-10",
+   "kind": "SQL",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "COUNT (SQL)",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 4] Credit-weighted score",
+   "id": "I-SQL-11",
+   "kind": "SQL",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 4] Retained or churned in March",
+   "id": "I-SQL-12",
+   "kind": "SQL",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Correlated Subqueries",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 4] Internship tracker",
+   "id": "Q-MDB-04",
+   "kind": "MongoDB",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 4] Busiest Thriller actors",
+   "id": "I-MDB-07",
+   "kind": "MongoDB",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 4] Catalogue size per platform",
+   "id": "I-MDB-08",
+   "kind": "MongoDB",
+   "day": 4,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group"
+   ]
+  },
+  {
+   "title": "[Day 5] Driver ratings",
+   "id": "Q-SQL-09",
+   "kind": "SQL",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "COUNT (SQL)",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 5] Pass rate by course",
+   "id": "Q-SQL-10",
+   "kind": "SQL",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - GROUP BY Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 5] Win-back list",
+   "id": "I-SQL-13",
+   "kind": "SQL",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 5] Daily active users",
+   "id": "I-SQL-14",
+   "kind": "SQL",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Date & Time Functions",
+    "Common Table Expressions (CTEs)",
+    "Window Functions - Lead and Lag",
+    "SQL - DISTINCT Clause"
+   ]
+  },
+  {
+   "title": "[Day 5] Department headcount",
+   "id": "I-SQL-15",
+   "kind": "SQL",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Views",
+    "Non Correlated Subqueries",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 5] Club inventory updates",
+   "id": "Q-MDB-05",
+   "kind": "MongoDB",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 5] Cheap delivery",
+   "id": "I-MDB-09",
+   "kind": "MongoDB",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Embedding Documents"
+   ]
+  },
+  {
+   "title": "[Day 5] Customer revenue pipeline",
+   "id": "I-MDB-10",
+   "kind": "MongoDB",
+   "day": 5,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Aggregation Pipeline",
+    "MongoDB $lookup"
+   ]
+  },
+  {
+   "title": "[Day 6] Gym streak report",
+   "id": "Q-SQL-11",
+   "kind": "SQL",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window Functions - Lead and Lag"
+   ]
+  },
+  {
+   "title": "[Day 6] Pricier than average",
+   "id": "Q-SQL-12",
+   "kind": "SQL",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "AVG (SQL)",
+    "Non Correlated Subqueries"
+   ]
+  },
+  {
+   "title": "[Day 6] Duplicate emails",
+   "id": "I-SQL-16",
+   "kind": "SQL",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL String Functions",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 6] Each customer's first order",
+   "id": "I-SQL-17",
+   "kind": "SQL",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "SQL Date & Time Functions"
+   ]
+  },
+  {
+   "title": "[Day 6] Each driver's best day",
+   "id": "I-SQL-18",
+   "kind": "SQL",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 6] Critics' picks",
+   "id": "Q-MDB-06",
+   "kind": "MongoDB",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Embedding Documents",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 6] Hindi dramas",
+   "id": "I-MDB-11",
+   "kind": "MongoDB",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 6] Languages on offer",
+   "id": "I-MDB-12",
+   "kind": "MongoDB",
+   "day": 6,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 7] Hostel complaint board",
+   "id": "Q-SQL-13",
+   "kind": "SQL",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 7] Remove duplicate employee records",
+   "id": "Q-SQL-14",
+   "kind": "SQL",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "SQL - DELETE Command"
+   ]
+  },
+  {
+   "title": "[Day 7] First login and week one",
+   "id": "I-SQL-19",
+   "kind": "SQL",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Date & Time Functions",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 7] Headcount growth by year",
+   "id": "I-SQL-20",
+   "kind": "SQL",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Date & Time Functions",
+    "Common Table Expressions (CTEs)",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 7] Comebacks after a break",
+   "id": "I-SQL-21",
+   "kind": "SQL",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Date & Time Functions",
+    "Window Functions - Lead and Lag"
+   ]
+  },
+  {
+   "title": "[Day 7] Meena Rao in a lead role",
+   "id": "Q-MDB-07",
+   "kind": "MongoDB",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Embedding Documents",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 7] Mumbai price hike",
+   "id": "I-MDB-13",
+   "kind": "MongoDB",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 7] New inspection for Tandoor Tales",
+   "id": "I-MDB-14",
+   "kind": "MongoDB",
+   "day": 7,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 8] Revenue per customer",
+   "id": "Q-SQL-15",
+   "kind": "SQL",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SUM (SQL)",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 8] 3-ride moving average fare",
+   "id": "Q-SQL-16",
+   "kind": "SQL",
+   "day": 8,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window Functions - Frames"
+   ]
+  },
+  {
+   "title": "[Day 8] Managers with a team",
+   "id": "I-SQL-22",
+   "kind": "SQL",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL Self Join"
+   ]
+  },
+  {
+   "title": "[Day 8] Marks sheet",
+   "id": "I-SQL-23",
+   "kind": "SQL",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - GROUP BY Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 8] Office cities vs home cities",
+   "id": "I-SQL-24",
+   "kind": "SQL",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Set Operations"
+   ]
+  },
+  {
+   "title": "[Day 8] Missing box office",
+   "id": "Q-MDB-08",
+   "kind": "MongoDB",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 8] Not so budget anymore",
+   "id": "I-MDB-15",
+   "kind": "MongoDB",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 8] Not streaming anywhere",
+   "id": "I-MDB-16",
+   "kind": "MongoDB",
+   "day": 8,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 9] Best sellers in each category",
+   "id": "Q-SQL-17",
+   "kind": "SQL",
+   "day": 9,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 9] Customer conversion funnel",
+   "id": "Q-SQL-18",
+   "kind": "SQL",
+   "day": 9,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL - UNION Operator"
+   ]
+  },
+  {
+   "title": "[Day 9] Orders by status",
+   "id": "I-SQL-25",
+   "kind": "SQL",
+   "day": 9,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - GROUP BY Clause",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 9] Out-earning the manager",
+   "id": "I-SQL-26",
+   "kind": "SQL",
+   "day": 9,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Self Join"
+   ]
+  },
+  {
+   "title": "[Day 9] Reusable department summary",
+   "id": "I-SQL-27",
+   "kind": "SQL",
+   "day": 9,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL Views",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 9] Tag Gold customers' orders",
+   "id": "Q-MDB-09",
+   "kind": "MongoDB",
+   "day": 9,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 9] Page 2 of the Hindi screen",
+   "id": "I-MDB-17",
+   "kind": "MongoDB",
+   "day": 9,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods"
+   ]
+  },
+  {
+   "title": "[Day 9] Purge cancelled orders",
+   "id": "I-MDB-18",
+   "kind": "MongoDB",
+   "day": 9,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Delete Methods"
+   ]
+  },
+  {
+   "title": "[Day 10] Day-1 retention",
+   "id": "Q-SQL-19",
+   "kind": "SQL",
+   "day": 10,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL Date & Time Functions",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 10] Longest login streak",
+   "id": "Q-SQL-20",
+   "kind": "SQL",
+   "day": 10,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "Common Table Expressions (CTEs)"
+   ]
+  },
+  {
+   "title": "[Day 10] Riders who switch drivers",
+   "id": "I-SQL-28",
+   "kind": "SQL",
+   "day": 10,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 10] Salary ladder in each department",
+   "id": "I-SQL-29",
+   "kind": "SQL",
+   "day": 10,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "Window Functions - Lead and Lag"
+   ]
+  },
+  {
+   "title": "[Day 10] Salary revision with a correction",
+   "id": "I-SQL-30",
+   "kind": "SQL",
+   "day": 10,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "TCL (SQL)",
+    "SQL - UPDATE Command"
+   ]
+  },
+  {
+   "title": "[Day 10] Not yet reviewed",
+   "id": "Q-MDB-10",
+   "kind": "MongoDB",
+   "day": 10,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 10] Ratings stored as text",
+   "id": "I-MDB-19",
+   "kind": "MongoDB",
+   "day": 10,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $match",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 10] Top inspection result in 2025",
+   "id": "I-MDB-20",
+   "kind": "MongoDB",
+   "day": 10,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 11] Second order within 30 days",
+   "id": "Q-SQL-21",
+   "kind": "SQL",
+   "day": 11,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL Date & Time Functions",
+    "Window Functions - Lead and Lag"
+   ]
+  },
+  {
+   "title": "[Day 11] Loyal rider-driver pairs",
+   "id": "Q-SQL-22",
+   "kind": "SQL",
+   "day": 11,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL Inner Join"
+   ]
+  },
+  {
+   "title": "[Day 11] Second highest salary",
+   "id": "I-SQL-31",
+   "kind": "SQL",
+   "day": 11,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Correlated Subqueries",
+    "MAX (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 11] Spend by category, side by side",
+   "id": "I-SQL-32",
+   "kind": "SQL",
+   "day": 11,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - GROUP BY Clause",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 11] Failures by section",
+   "id": "I-SQL-33",
+   "kind": "SQL",
+   "day": 11,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Correlated Subqueries",
+    "SQL - CASE Statement"
+   ]
+  },
+  {
+   "title": "[Day 11] Cafe sales pipeline",
+   "id": "Q-MDB-11",
+   "kind": "MongoDB",
+   "day": 11,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "MongoDB Aggregation Pipeline",
+    "MongoDB $lookup"
+   ]
+  },
+  {
+   "title": "[Day 11] Two-genre dramas",
+   "id": "I-MDB-21",
+   "kind": "MongoDB",
+   "day": 11,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 11] Veg on a budget in Bengaluru",
+   "id": "I-MDB-22",
+   "kind": "MongoDB",
+   "day": 11,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Find Methods",
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 12] Monthly revenue growth",
+   "id": "Q-SQL-23",
+   "kind": "SQL",
+   "day": 12,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window Functions - Lead and Lag"
+   ]
+  },
+  {
+   "title": "[Day 12] Net revenue after returns",
+   "id": "Q-SQL-24",
+   "kind": "SQL",
+   "day": 12,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL Date & Time Functions",
+    "Common Table Expressions (CTEs)",
+    "Window Functions - Lead and Lag",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 12] People you may know",
+   "id": "I-SQL-34",
+   "kind": "SQL",
+   "day": 12,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - HAVING Clause",
+    "SQL Self Join"
+   ]
+  },
+  {
+   "title": "[Day 12] Top earner in each department",
+   "id": "I-SQL-35",
+   "kind": "SQL",
+   "day": 12,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "Over and Partition By (SQL)",
+    "Window rank functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 12] Payout reconciliation",
+   "id": "I-SQL-36",
+   "kind": "SQL",
+   "day": 12,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL Full (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 12] Busiest lead actors",
+   "id": "Q-MDB-12",
+   "kind": "MongoDB",
+   "day": 12,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 12] Customers with no orders",
+   "id": "Q-MDB-13",
+   "kind": "MongoDB",
+   "day": 12,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "MongoDB $lookup"
+   ]
+  },
+  {
+   "title": "[Day 12] Category sales",
+   "id": "I-MDB-23",
+   "kind": "MongoDB",
+   "day": 12,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 13] Payroll share by department",
+   "id": "Q-SQL-25",
+   "kind": "SQL",
+   "day": 13,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window Functions (SQL)",
+    "SQL Null Function"
+   ]
+  },
+  {
+   "title": "[Day 13] Section toppers",
+   "id": "Q-SQL-26",
+   "kind": "SQL",
+   "day": 13,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 13] When do people log in?",
+   "id": "I-SQL-37",
+   "kind": "SQL",
+   "day": 13,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "Window rank functions (SQL)",
+    "SQL Date & Time Functions"
+   ]
+  },
+  {
+   "title": "[Day 13] The race for the top marks",
+   "id": "I-SQL-38",
+   "kind": "SQL",
+   "day": 13,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window rank functions (SQL)",
+    "Common Table Expressions (CTEs)"
+   ]
+  },
+  {
+   "title": "[Day 13] Who reports to whom",
+   "id": "I-SQL-39",
+   "kind": "SQL",
+   "day": 13,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL Left (Outer) Join",
+    "SQL Self Join"
+   ]
+  },
+  {
+   "title": "[Day 13] Late-night dinner plans",
+   "id": "Q-MDB-14",
+   "kind": "MongoDB",
+   "day": 13,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Query Operators"
+   ]
+  },
+  {
+   "title": "[Day 13] Revenue by customer tier",
+   "id": "Q-MDB-15",
+   "kind": "MongoDB",
+   "day": 13,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB $lookup"
+   ]
+  },
+  {
+   "title": "[Day 13] City scorecard",
+   "id": "I-MDB-24",
+   "kind": "MongoDB",
+   "day": 13,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB $group",
+    "MongoDB Aggregation Pipeline"
+   ]
+  },
+  {
+   "title": "[Day 14] Referral leaderboard",
+   "id": "Q-SQL-27",
+   "kind": "SQL",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL Left (Outer) Join"
+   ]
+  },
+  {
+   "title": "[Day 14] Advertiser status update",
+   "id": "Q-SQL-28",
+   "kind": "SQL",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL - CASE Statement",
+    "SQL - UPDATE Command"
+   ]
+  },
+  {
+   "title": "[Day 14] Reaching 5000 in lifetime spend",
+   "id": "I-SQL-40",
+   "kind": "SQL",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "SQL Views",
+    "Window Functions - Lead and Lag",
+    "Window Functions (SQL)"
+   ]
+  },
+  {
+   "title": "[Day 14] Three days in a row",
+   "id": "I-SQL-41",
+   "kind": "SQL",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Window Functions - Lead and Lag"
+   ]
+  },
+  {
+   "title": "[Day 14] Gaps in course enrolment",
+   "id": "I-SQL-42",
+   "kind": "SQL",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "Correlated Subqueries",
+    "SQL - UNION Operator"
+   ]
+  },
+  {
+   "title": "[Day 14] Review unpaid orders",
+   "id": "Q-MDB-16",
+   "kind": "MongoDB",
+   "day": 14,
+   "difficulty": "Medium",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Update Operators"
+   ]
+  },
+  {
+   "title": "[Day 14] Onboarding a new outlet",
+   "id": "Q-MDB-17",
+   "kind": "MongoDB",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Methods",
+    "MongoDB Insert Methods"
+   ]
+  },
+  {
+   "title": "[Day 14] Consistently clean kitchens",
+   "id": "I-MDB-25",
+   "kind": "MongoDB",
+   "day": 14,
+   "difficulty": "Hard",
+   "marks": 30,
+   "topics": [
+    "MongoDB Update Operators",
+    "MongoDB Aggregation Pipeline"
+   ]
+  }
+ ]
+}
