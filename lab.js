@@ -379,9 +379,20 @@ function renderData(){
   const dbody = $('dbody'), chips = $('dchips');
   if (isSql(q)){
     const names = Object.keys(db.tables);
-    if (!names.includes(dataView)) dataView = names[0] || null;
-    $('dcrumb').textContent = 'dbms' + (dataView ? ' › ' + dataView : '');
-    chips.innerHTML = names.map(n => `<button type="button" class="chip${n===dataView?' on':''}" data-c="${h(n)}">${h(n)} · ${db.tables[n].rows.length}</button>`).join('');
+    if (dataView !== 'all' && !names.includes(dataView)) dataView = names[0] || null;
+    $('dcrumb').textContent = 'dbms' + (dataView === 'all' ? ' › all tables' : dataView ? ' › ' + dataView : '');
+    chips.innerHTML = `<button type="button" class="chip${dataView==='all'?' on':''}" data-c="all">database · ${names.length}</button>` +
+      names.map(n => `<button type="button" class="chip${n===dataView?' on':''}" data-c="${h(n)}">${h(n)} · ${db.tables[n].rows.length}</button>`).join('');
+    if (dataView === 'all'){
+      dbody.innerHTML = names.map(n => {
+        const tb = db.tables[n];
+        const cols = tb.cols.map(c => c.name);
+        return `<div class="dblock"><div class="dtitle">${h(n)} <span>${tb.rows.length} rows</span></div>
+          <table><tr>${cols.map(c => `<th>${h(c)}</th>`).join('')}</tr>${
+          tb.rows.map(r => `<tr>${cols.map(c => `<td>${h(cellText(r[c]))}</td>`).join('')}</tr>`).join('')}</table></div>`;
+      }).join('');
+      return;
+    }
     if (!dataView){ dbody.innerHTML = '<div class="empty">No tables in this question.</div>'; return; }
     const tb = db.tables[dataView];
     const cols = tb.cols.map(c => c.name);
@@ -391,9 +402,18 @@ function renderData(){
     const st = window.currentState();
     const dbn = Object.keys(st.dbs)[0] || 'shop';
     const names = Object.keys(st.dbs[dbn] ? st.dbs[dbn].colls : {});
-    if (!names.includes(dataView)) dataView = names[0] || null;
-    $('dcrumb').textContent = dbn + (dataView ? ' › ' + dataView : '');
-    chips.innerHTML = names.map(n => `<button type="button" class="chip${n===dataView?' on':''}" data-c="${h(n)}">${h(n)} · ${st.dbs[dbn].colls[n].docs.length}</button>`).join('');
+    if (dataView !== 'all' && !names.includes(dataView)) dataView = names[0] || null;
+    $('dcrumb').textContent = dbn + (dataView === 'all' ? ' › all collections' : dataView ? ' › ' + dataView : '');
+    chips.innerHTML = `<button type="button" class="chip${dataView==='all'?' on':''}" data-c="all">database · ${names.length}</button>` +
+      names.map(n => `<button type="button" class="chip${n===dataView?' on':''}" data-c="${h(n)}">${h(n)} · ${st.dbs[dbn].colls[n].docs.length}</button>`).join('');
+    if (dataView === 'all'){
+      dbody.innerHTML = names.map(n => {
+        const docs = st.dbs[dbn].colls[n].docs;
+        return `<div class="dblock"><div class="dtitle">${h(n)} <span>${docs.length} documents</span></div>${
+          docs.map(d => `<pre class="pdoc">${h(JSON.stringify(d, null, 1))}</pre>`).join('')}</div>`;
+      }).join('');
+      return;
+    }
     if (!dataView){ dbody.innerHTML = '<div class="empty">No collections in this question.</div>'; return; }
     const docs = st.dbs[dbn].colls[dataView].docs;
     dbody.innerHTML = docs.map(d => `<pre class="pdoc">${h(JSON.stringify(d, null, 1))}</pre>`).join('');
@@ -489,8 +509,12 @@ $('outline').addEventListener('click', e => {
   if (t.id === 'olHide'){ sideOff = !sideOff; document.body.classList.toggle('side-off', sideOff); saveOutline(); return; }
   const qi = t.closest('[data-i]');
   if (qi){ goTo(+qi.dataset.i); return; }
-  const chip = t.closest('[data-c]');
-  if (chip){ dataView = chip.dataset.c; renderData(); return; }
+});
+$('dchips').addEventListener('click', e => {
+  const chip = e.target.closest('[data-c]');
+  if (!chip) return;
+  dataView = chip.dataset.c;
+  renderData();
 });
 function showDataset(){
   const q = Q();

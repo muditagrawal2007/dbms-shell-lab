@@ -175,7 +175,7 @@ table.prev th{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:
 #cmd{flex:1 1 240px;background:transparent;border:0;outline:0;color:#fff;font-size:14.5px;line-height:1.45;resize:none;padding:2px 0;min-height:24px;caret-color:var(--mint)}
 
 /* ---------- data panel ---------- */
-.data{height:34%;min-height:160px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
+.data{height:36%;min-height:190px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
 .data.min{height:auto;min-height:0}
 .data.min .dbody{display:none}
 .dhead{display:flex;align-items:center;gap:10px;padding:9px 14px;border-bottom:1px solid var(--line2);font-size:14px;flex-wrap:wrap}
@@ -193,6 +193,9 @@ table.prev th{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:
 .dbody th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.8px;position:sticky;top:0;background:#fff;padding-top:10px}
 .dbody .pdoc{margin:8px 0}
 .empty{color:var(--muted);font-size:14px;padding:12px 0}
+.dblock{padding-top:10px}
+.dtitle{font-family:"Source Code Pro",Menlo,Consolas,monospace;font-size:13px;font-weight:bold;color:var(--accent);padding:4px 0}
+.dtitle span{font-family:inherit;font-weight:normal;color:var(--faint)}
 
 /* ---------- footer ---------- */
 .bot{flex:none;display:flex;align-items:center;gap:16px;padding:10px 16px;border-top:1px solid var(--line);background:var(--card)}
@@ -235,8 +238,8 @@ table.prev th{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:
   .brand small,.prog .bar,.fsbtn{display:none}
   .panes{grid-template-columns:1fr;padding:12px}
   .q{padding:20px 18px}
-  .shell{min-height:420px}
-  .data{height:auto;max-height:340px}
+  .shell{min-height:340px;max-height:48vh}
+  .data{height:auto;max-height:360px}
   .bot{flex-wrap:wrap;gap:10px}
   .credit{order:5;flex-basis:100%;margin:0;text-align:center}
   .crumb{flex:1;text-align:center}
