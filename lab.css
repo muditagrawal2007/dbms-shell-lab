@@ -115,6 +115,22 @@ table.prev th{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:
 .pdoc{margin:0;background:var(--sh-bg);color:var(--sh-str);padding:10px 12px;border-radius:6px;font-size:12px;line-height:1.45;white-space:pre-wrap;overflow-x:auto}
 
 /* ---------- think-it-through steps ---------- */
+.starter{border:1px solid #F5C451;border-radius:8px;background:#FFFBF2;padding:12px 14px}
+.shead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.shead b{font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:1px;color:var(--warn)}
+.shead span{font-size:13px;color:var(--muted)}
+.starter .codebox pre{margin:0;background:var(--sh-bg);color:var(--sh-str);padding:12px 14px;border-radius:6px;font-size:13.5px;line-height:1.5;white-space:pre-wrap;overflow:auto;padding-right:86px !important}
+.srow{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-top:10px}
+.srow .mini{border:1px solid var(--line);background:#fff;border-radius:6px;font-size:12px;padding:4px 10px;color:var(--ink);white-space:nowrap}
+.srow .mini:hover{border-color:var(--ink2)}
+.sout{flex:1;min-width:220px}
+.sout>summary{cursor:pointer;font-size:12px;color:var(--muted);list-style:none}
+.sout>summary::-webkit-details-marker{display:none}
+.sout>summary:before{content:"▸ ";color:var(--warn)}
+.sout[open]>summary:before{content:"▾ "}
+.sout>summary:hover{color:var(--ink)}
+.sout pre{margin:6px 0 0;background:var(--sh-bg);color:var(--sh-str);padding:10px 12px;border-radius:6px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;overflow:auto;max-height:240px}
+
 .steps{border:1px solid var(--line);border-radius:8px;background:var(--page)}
 .steps>summary{cursor:pointer;padding:11px 14px;font-weight:bold;font-size:14px;color:var(--ink2);list-style:none}
 .steps>summary::-webkit-details-marker{display:none}

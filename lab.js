@@ -312,6 +312,7 @@ function renderQ(){
     ${q.topics && q.topics.length ? `<div class="chips">${q.topics.map(t => `<span class="chip">${h(t)}</span>`).join('')}</div>` : ''}
     ${q.intro ? `<div class="story">${q.intro}</div>` : ''}
     ${q.tasks ? `<div class="tasks">${q.tasks}</div>` : ''}
+    ${starterHtml(q)}
     ${stepsHtml(q)}
     ${st}
     ${expectHtml}
@@ -321,6 +322,8 @@ function renderQ(){
     </div>
     ${revealed ? revealHtml(q, g) : ''}`;
   $('rev').onclick = () => { revealed = !revealed; renderQ(); };
+  const ls = $('loadStarter');
+  if (ls) ls.onclick = () => { cmd.value = q.starter; cmd.focus(); cmd.scrollIntoView({ block:'nearest' }); };
   $('rst').onclick = () => { goTo(idx, true); };
   box.querySelectorAll('[data-opt]').forEach(b => b.onclick = () => pickStep(q, b));
   box.querySelectorAll('.copy').forEach(b => b.onclick = () => copyText(b.dataset.txt, b));
@@ -330,6 +333,17 @@ function renderQ(){
     det.addEventListener('toggle', () => { stepsOpen = det.open; });
   }
   box.scrollTop = keepScroll;
+}
+/* the questions that ship an AI-written, still-wrong query */
+function starterHtml(q){
+  if (!q.starter) return '';
+  return `<div class="starter">
+    <div class="shead"><b>AI-generated code</b><span>it runs, but the result is wrong — debug it</span></div>
+    <div class="codebox"><pre>${h(q.starter)}</pre><button type="button" class="copy" data-txt="${h(q.starter)}">Copy</button></div>
+    <div class="srow"><button type="button" class="mini" id="loadStarter">Load into the shell</button>
+      ${q.starter_out ? `<details class="sout"><summary>What it prints right now</summary><pre>${h(q.starter_out)}</pre></details>` : ''}
+    </div>
+  </div>`;
 }
 function stepsHtml(q){
   if (!q.steps || !q.steps.length) return '';
@@ -430,6 +444,7 @@ function goTo(i, rebuild){
   revealed = false; status = null;
   seedQuestion(Q());
   stepsOpen = false;
+  cmd.value = Q().starter || '';
   out.innerHTML = '';
   banner();
   line(`── Question ${idx+1} · ${Q().id} ──`, 'sep');
